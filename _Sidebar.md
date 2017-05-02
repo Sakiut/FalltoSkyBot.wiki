@@ -3,3 +3,4 @@
 ## Messages
 
 [.hi](https://github.com/Sakiut/FalltoSkyBot/wiki/.hi)
+[.echo](https://github.com/Sakiut/FalltoSkyBot/wiki/.echo)
