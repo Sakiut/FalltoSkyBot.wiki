@@ -2,4 +2,4 @@
 
 ## Messages
 
-    [.hi](https://github.com/Sakiut/FalltoSkyBot/wiki/.hi)
+[.hi](https://github.com/Sakiut/FalltoSkyBot/wiki/.hi)
