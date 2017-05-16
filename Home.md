@@ -25,16 +25,16 @@ LeagueOfLegends:
   rankedfullinfo   Récupère les informations concernant les rankeds d'un invo...
   champion         Récupère les informations d'un champion
 Messages:
-  echo             Répète le message de l'utilisateur
+  [echo](https://github.com/Sakiut/FalltoSkyBot/wiki/.echo)             Répète le message de l'utilisateur
   bug              Rapporte un bug du bot à l'équipe de dev
   website          Affiche le site web du serveur
   ip               Envoie l'IP du serveur HolyFTS
-  mpecho           Envoie un MP via le bot
+  [mpecho](https://github.com/Sakiut/FalltoSkyBot/wiki/.mpecho)           Envoie un MP via le bot
   purge            Supprime le nombre de messages spécifié
   addme            Envoie le lien d'ajout du bot
   meme             Affiche une meme random parmi la bibliothèque
   emojis           Donne la liste des emojis du serveur
-  hi               Fall to Sky vous salue
+  [hi](https://github.com/Sakiut/FalltoSkyBot/wiki/.hi)               Fall to Sky vous salue
   roll             Donne un nombre aléatoire entre [start] et [end]
   report           Reporte un utilisateur au staff
   purgeuser        Supprime le nombre de messages spécifié du membre choisi
