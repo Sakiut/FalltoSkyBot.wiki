@@ -8,64 +8,63 @@ Ce wiki a pour objectif d'expliquer précisément le contenu, l'effet et le fonc
 Commandes Bot Fall to Sky
 
 Admin:
-  userinfo        Donne les informations concernant le joueur cité
-  test            Teste le bot [10 secondes]
-  randomplayer    Retourne un membre du serveur au hasard
   convoque        Envoie une convocation au joueur cité
-  disconnect      Déconnecte le bot - Bot Master uniquement
-  serverinfo      Donne les informations du serveur
-  perms           Donne les permissions du joueur choisi
-  setgame         Définit le jeu du bot
+  userinfo        Donne les informations concernant le joueur cité
   rules           Envoie le règlement du serveur à un joueur
+  setgame         Définit le jeu du bot
+  serverinfo      Donne les informations du serveur
+  randomplayer    Retourne un membre du serveur au hasard
+  perms           Donne les permissions du joueur choisi
+  test            Teste le bot [10 secondes]
+  disconnect      Déconnecte le bot - Bot Master uniquement
 Anime:
-  anime           Get anime informations
   manga           Get manga informations
+  anime           Get anime informations
 Jeux:
   ZCasino         Bienvenue au ZCasino !
 LeagueOfLegends:
   game            Montre les statistiques d'une game en cours
-  freechamps      Retourne la liste des champions gratuits
   unranked        Récupère les informations complètes des normal games d'un i...
-  summoner        Récupère les informations d'un invocateur
+  freechamps      Retourne la liste des champions gratuits
   champion        Récupère les informations d'un champion
+  summoner        Récupère les informations d'un invocateur
 Messages:
-  purge           Supprime le nombre de messages spécifié
-  addme           Envoie le lien d'ajout du bot
-  echo            Répète le message de l'utilisateur
-  bug             Rapporte un bug du bot à l'équipe de dev
-  mpecho          Envoie un MP via le bot
-  website         Affiche le site web du serveur
   roll            Donne un nombre aléatoire entre [start] et [end]
-  meme            Affiche une meme random parmi la bibliothèque
-  ip              Envoie l'IP du serveur Minecraft
-  emojis          Donne la liste des emojis du serveur
-  ld              Donne les stats d'un profil leveldown
   purgeuser       Supprime le nombre de messages spécifié du membre choisi
+  bug             Rapporte un bug du bot à l'équipe de dev
   report          Reporte un utilisateur au staff
-  hi              Fall to Sky vous salue
+  emojis          Donne la liste des emojis du serveur
+  echo            Répète le message de l'utilisateur
+  meme            Affiche une meme random parmi la bibliothèque
   messcount       Donne le nombre de messages envoyés dans le channel
+  mpecho          Envoie un MP via le bot
+  ld              Donne les stats d'un profil leveldown
+  purge           Supprime le nombre de messages spécifié
+  website         Affiche le site web du serveur
+  hi              Fall to Sky vous salue
+  ip              Envoie l'IP du serveur Minecraft
+  addme           Envoie le lien d'ajout du bot
 Moderation:
-  pardon          Pardonne un utilisateur (lui retire un avertissement)
-  checkwarn       Montre le nombre d'avertissements d'un utilisateur
   warn            Avertit un utilisateur
+  checkwarn       Montre le nombre d'avertissements d'un utilisateur
+  mute            Mute un utilisateur
+  unmute          
+  pardon          Pardonne un utilisateur (lui retire un avertissement)
 Music:
-  skip            Vote pour passer la musique. 
-  volume          Changer le volume de la musique en cours
-  resume          Reprend la musique
-  summon          Rejoint le channel vocal de l'émetteur
-  play            Lance une musique
-  stop            Coupe la musique en cours et quitte le channel vocal
-  join            Rejoindre un channel vocal
-  pause           Met la musique en pause
   playing         Montre quelle musique est jouée actuellement
+  stop            Coupe la musique en cours et quitte le channel vocal
+  summon          Rejoint le channel vocal de l'émetteur
+  join            Rejoindre un channel vocal
+  resume          Reprend la musique
+  pause           Met la musique en pause
+  skip            Vote pour passer la musique. 
+  play            Lance une musique
+  volume          Changer le volume de la musique en cours
 RSS:
-  updatelastentry [ADMIN] Force la dernière entrée RSS
   forceupdate     [ADMIN] Teste le système d'update de flux RSS
+  updatelastentry [ADMIN] Force la dernière entrée RSS
 Vote:
-  voters          Liste des votants et leur vote
-  vote            Répondre à un vote par oui ou non
-  votestatus      Donne le statut du vote en cours
-  votestop        Arrête le vote
+  votestop        Arrêter le vote en cours
   votestart       Démarrer un vote
 ​No Category:
   help            Shows this message.
